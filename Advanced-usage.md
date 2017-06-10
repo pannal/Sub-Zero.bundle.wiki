@@ -17,7 +17,7 @@ In the Advanced channel menu, you'll see the following:
 
 TODO: REPLACE PICTURE
 
-![Advanced_1](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/Images/Advanced_1.png)
+![Advanced_1](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/GUI/Adv/Adv1.png)
 
 1. Restart the plugin
  * This will restart Sub-Zero, and read the configuration
