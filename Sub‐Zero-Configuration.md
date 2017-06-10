@@ -36,6 +36,9 @@ Sub-Zero allows you to select the best subtitle from multiple providers:
 8. Since Addic7ed tends to have better subtitles for Shows, you boost the score of subtitles from Addic7ed, by enabling this option, when compared to other enabled providers
 9. Addic7ed: Use random user agent: Randomizes the user agent with which the Addic7ed service is being queried. Recommended for now.
 
+![Provider](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/Conf/Conf_Provider2.png)
+
+
 
 
 6. Download from TVsubtitles.net if enabled
