@@ -7,7 +7,7 @@ To access the configuration of Sub-Zero, first select the Channels menu, and the
 You can also access Sub-Zero's settings from the Agents menu in your PMS configuration.
 
 ![Channels](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/Channel/Select_Channels.png)
-![Select Gear Icon](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/Images/Select_Gear_Icon.png)
+![Select Gear Icon](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/Channel/Select_Gear_Icon.png)
 
 The configuration page will now show. Let's go through that for a short couple of steps:
 
