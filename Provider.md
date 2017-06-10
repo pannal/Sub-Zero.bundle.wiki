@@ -18,3 +18,8 @@ To configure Providers, read ahead
 9. Addic7ed: Use random user agent: Randomizes the user agent with which the Addic7ed service is being queried. Recommended for now.
 
 ![Provider](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/Conf/Conf_Provider2.png)
+
+
+[[Return to Configuration Menu|Sub‐Zero-Configuration#Provider]]
+
+[[Back to main page|Home]]
