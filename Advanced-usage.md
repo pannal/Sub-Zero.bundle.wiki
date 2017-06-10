@@ -36,8 +36,22 @@ In the Advanced channel menu, you'll see the following:
 4. Re-Apply mods of all stored subtitles
     * **TODO PANNI !!!!!**
 
+![Advanced_3](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/GUI/Adv/Adv3.png)
 
+1. Log the plugin's scheduled task state storage
+    * **TODO PANNI !!!!!**
+2. Log the plugin's internal ignorelist storage
+    * **TODO PANNI !!!!!**
+3. Log the plugin's complete state storage
 
+![Advanced_4](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/GUI/Adv/Adv4.png)
+
+1. Reset the plugin's scheduled task state storage
+    * **TODO PANNI !!!!!**
+2. Reset the plugin's internal ignorelist storage
+    * **TODO PANNI !!!!!**
+3. Invalidate Sub-Zero metadata crashes (Subminimal)
+    * **TODO PANNI !!!!!**
 
 [[Next page|Developers-Corner]]
 
