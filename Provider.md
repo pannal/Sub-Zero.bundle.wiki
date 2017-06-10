@@ -25,8 +25,10 @@ To configure Providers, read ahead
 5. Enable [NapiProject.pl](http://napiproject.pl/) (Polish)
 6. Enable [shooter.cn](http://shooter.cn/) (Chinese)
 7. Enable [SubCenter](http://www.subscenter.org/he/) (Hebrew)
-
-
+8. User Name for above
+9. Password for above
+10. Search enabled providers simultaneously 
+    * This will, if enabled, spawn multiple searches at the same time 
 
 
 [[Return to Configuration Menu|Sub‐Zero-Configuration#Provider]]
