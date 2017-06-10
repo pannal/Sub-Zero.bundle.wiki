@@ -19,7 +19,10 @@ To configure Providers, read ahead
 
 ![Provider](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/Conf/Conf_Provider2.png)
 
-1. Enable [Legendas TV](http://legendas.tv/)
+1. Enable <a href="http://legendas.tv/" target="_blank">Legendas TV</a>
+
+
+[Legendas TV](http://legendas.tv/)
 2. Username for above
 3. Password for above
 
