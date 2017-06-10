@@ -19,12 +19,13 @@ TODO: REPLACE PICTURE
 
 ![Advanced_1](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/GUI/Adv/Adv1.png)
 
-1. Restart the plugin
- * This will restart Sub-Zero, and read the configuration
-2. This will make a log entry of the selected setting.
- * Used if debugging, or if asked so by a developer
-3. This will reset a saved setting to it's default
- * Used if debugging, or if asked so by a developer
+1. Return to Home menu
+2. Restart the plugin
+  * This will restart Sub-Zero, and read the configuration
+3. Get my Logs
+  * When selected, it'll show an url. **Copy and paste that into a new browser** tab to download SZ logs
+4. Trigger find better subtitles
+  * This will make SZ go hunting for better subs, if avail
 
 [[Next page|Developers-Corner]]
 
