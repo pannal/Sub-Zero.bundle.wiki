@@ -15,8 +15,6 @@ To lookup your personal token, take a peak [here](https://support.plex.tv/hc/en-
 
 In the Advanced channel menu, you'll see the following:
 
-TODO: REPLACE PICTURE
-
 ![Advanced_1](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/GUI/Adv/Adv1.png)
 
 1. Return to Home menu
@@ -26,6 +24,20 @@ TODO: REPLACE PICTURE
     * When selected, it'll show an url. **Copy and paste that into a new browser** tab to download SZ logs
 4. Trigger find better subtitles
     * This will make SZ go hunting for better subs, if avail
+
+![Advanced_2](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/GUI/Adv/Adv2.png)
+
+1. Trigger Subtitle storage maintenance
+    * **TODO PANNI !!!!!**
+2. Trigger Subtitle storage migration
+    * **TODO PANNI !!!!!**
+3. Apply configured Subtitle mods to all (active) stored subtitles
+    * **TODO PANNI !!!!!**
+4. Re-Apply mods of all stored subtitles
+    * **TODO PANNI !!!!!**
+
+
+
 
 [[Next page|Developers-Corner]]
 
