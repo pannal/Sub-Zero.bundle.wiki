@@ -12,7 +12,7 @@ You can also access Sub-Zero's settings from the Agents menu in your PMS configu
 The configuration page will now show. Let's go through that for a short couple of steps:
 
 ## Language configuration
-![Language](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/Images/Settings-1-Language.png)
+![Language](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/Conf/Conf_Languages.png)
 
 1. Subtitle language (1)/(2)/(3): The languages to download subtitles for
 2. Additional Subtitle languages (Use [ISO-639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) or [IETF](http://data.okfn.org/data/core/language-codes#resource-ietf-language-tags) language codes, on a comma separated list)
