@@ -21,8 +21,12 @@ The configuration page will now show. Let's go through that for a short couple o
 5. Restrict to one language (Only used if you only download for one language, and will avoid MyMedia.**LangCode**.srt)
 6. When detecting embedded subtitles in a media, and it's without a language code (UND/Unknown), it will be treated as selected language number 1
 
+<a name="Provider"></a>
 ## Provider configuration
-Sub-Zero allows you to select the best subtitle from multiple providers:
+Sub-Zero allows you to select the best subtitle from multiple providers
+To configure those, look [[here|Provider]]
+
+
 
 ![Provider](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/Conf/Conf_Provider1.png)
 
