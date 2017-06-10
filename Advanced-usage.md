@@ -1,4 +1,4 @@
-**TODO: REPLACE PICS AND ADJ. TEXT**
+**TODO:WORK FOR @pannel HERE. Look for TODO**
 
 # Advanced Usage
 Here you'll find information about adv. usage, and please only use the info below, if you know what you are doing
