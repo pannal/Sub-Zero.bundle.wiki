@@ -18,7 +18,10 @@ Then select `Advanced functions` (Item 4) at the very bottom
 
 ![Adv. function](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/GUI/MainMenu/GUI_Menu2.png)
 
-Then select `Get my logs` and a link will show. If you can't grab the link from the appearing popup, you can get the link from the titlebar in PlexWeb.
+![Adv. function_Logs](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/GUI/Adv/Adv1.png)
+
+
+Then select `Get my logs` (Item 3) and a link will show. If you can't grab the link from the appearing popup, you can get the link from the titlebar in PlexWeb.
 Copy and paste that into a new browser tab, and a zip file will be downloaded with your log files
 <a name="NotStarted"></a>
 # Sub-Zero channel is not showing
