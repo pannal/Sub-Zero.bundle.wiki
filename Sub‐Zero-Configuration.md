@@ -22,15 +22,22 @@ The configuration page will now show. Let's go through that for a short couple o
 6. When detecting embedded subtitles in a media, and it's without a language code (UND/Unknown), it will be treated as selected language number 1
 
 ## Provider configuration
-![Provider](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/Images/Settings-2-Provider.png)
-
 Sub-Zero allows you to select the best subtitle from multiple providers:
 
+![Provider](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/Conf/Conf_Provider1.png)
+
 1. Download from OpenSubtitles if enabled. Username/Password is required!
-2. Download from Podnapisi.NET if enabled
-3. Download from Addic7ed if enabled. Add Username/Password for access to download more subtitles during each run
-4. Since Addic7ed tends to have better subtitles for Shows, you boost the score of subtitles from Addic7ed, by enabling this option, when compared to other enabled providers
-5. Addic7ed: Use random user agent: Randomizes the user agent with which the Addic7ed service is being queried. Recommended for now.
+2. OpenSubtitles User Name
+3. Password for above
+4. Enable downloads from Podnapsi
+5. Download from Addic7ed if enabled. Add Username/Password for access to download more subtitles during each run
+6. Username for above
+7. Password for above
+8. Since Addic7ed tends to have better subtitles for Shows, you boost the score of subtitles from Addic7ed, by enabling this option, when compared to other enabled providers
+9. Addic7ed: Use random user agent: Randomizes the user agent with which the Addic7ed service is being queried. Recommended for now.
+
+
+
 6. Download from TVsubtitles.net if enabled
 
 ## Scanning configuration
