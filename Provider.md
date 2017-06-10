@@ -21,6 +21,9 @@ To configure Providers, read ahead
 1. Enable [Legendas TV](http://legendas.tv/)
 2. Username for above
 3. Password for above
+4. Enable [tvsubtitles.net](http://www.tvsubtitles.net/)
+5. Enable [NapiProject.pl](http://napiproject.pl/) (Polish)
+
 
 
 
