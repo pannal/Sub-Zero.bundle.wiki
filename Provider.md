@@ -11,11 +11,11 @@ To configure Providers, read ahead
 2. [OpenSubtitles](https://www.opensubtitles.org/) User Name
 3. Password for above
 4. Enable downloads from [Podnapsi](https://www.podnapisi.net/)
-5. Download from Addic7ed if enabled. Add Username/Password for access to download more subtitles during each run
+5. Download from [Addic7ed](http://www.addic7ed.com/) if enabled. Add Username/Password for access to download more subtitles during each run
 6. Username for above
 7. Password for above
-8. Since Addic7ed tends to have better subtitles for Shows, you boost the score of subtitles from Addic7ed, by enabling this option, when compared to other enabled providers
-9. Addic7ed: Use random user agent: Randomizes the user agent with which the Addic7ed service is being queried. Recommended for now.
+8. Since [Addic7ed](http://www.addic7ed.com/) tends to have better subtitles for Shows, you boost the score of subtitles from [Addic7ed](http://www.addic7ed.com/), by enabling this option, when compared to other enabled providers
+9. Addic7ed: Use random user agent: Randomizes the user agent with which the [Addic7ed](http://www.addic7ed.com/) service is being queried. Recommended for now.
 
 ![Provider](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/Conf/Conf_Provider2.png)
 
