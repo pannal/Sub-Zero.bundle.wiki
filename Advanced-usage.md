@@ -21,11 +21,11 @@ TODO: REPLACE PICTURE
 
 1. Return to Home menu
 2. Restart the plugin
-  * This will restart Sub-Zero, and read the configuration
+    * This will restart Sub-Zero, and read the configuration
 3. Get my Logs
-  * When selected, it'll show an url. **Copy and paste that into a new browser** tab to download SZ logs
+    * When selected, it'll show an url. **Copy and paste that into a new browser** tab to download SZ logs
 4. Trigger find better subtitles
-  * This will make SZ go hunting for better subs, if avail
+    * This will make SZ go hunting for better subs, if avail
 
 [[Next page|Developers-Corner]]
 
