@@ -23,6 +23,8 @@ To configure Providers, read ahead
 3. Password for above
 4. Enable [tvsubtitles.net](http://www.tvsubtitles.net/)
 5. Enable [NapiProject.pl](http://napiproject.pl/) (Polish)
+6. Enable [shooter.cn](http://shooter.cn/) (Chinese)
+7. Enable [SubCenter](http://www.subscenter.org/he/) (Hebrew)
 
 
 
