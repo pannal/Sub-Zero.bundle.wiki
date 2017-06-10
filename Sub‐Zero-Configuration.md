@@ -24,9 +24,11 @@ The configuration page will now show. Let's go through that for a short couple o
 <a name="Provider"></a>
 ## Provider configuration
 Sub-Zero allows you to select the best subtitle from multiple providers
-To configure those, look [[here|Provider]]
+To configure those, look 
 
-6. Download from TVsubtitles.net if enabled
+### [[here|Provider]]
+
+
 
 ## Scanning configuration
 ![Scanning](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/Images/Settings-3-Scan.png)
