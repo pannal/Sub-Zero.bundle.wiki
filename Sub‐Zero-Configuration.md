@@ -19,6 +19,7 @@ The configuration page will now show. Let's go through that for a short couple o
 3. Only download foreign/forced subtitles
 4. Treat [IETF language](https://en.wikipedia.org/wiki/IETF_language_tag) tags as [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) (e.g. pt-BR = pt; this means that a pt-BR language tag will display as "Portuguese" in clients)
 5. Restrict to one language (Only used if you only download for one language, and will avoid MyMedia.**LangCode**.srt)
+6. When detecting embedded subtitles in a media, and it's without a language code (UND/Unknown), it will be treated as selected language number 1
 
 ## Provider configuration
 ![Provider](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/Images/Settings-2-Provider.png)
