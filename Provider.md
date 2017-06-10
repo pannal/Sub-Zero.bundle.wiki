@@ -8,9 +8,9 @@ To configure Providers, read ahead
 ![Provider](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/Conf/Conf_Provider1.png)
 
 1. Download from [OpenSubtitles](https://www.opensubtitles.org/) if enabled. Username/Password is required!
-2. OpenSubtitles User Name
+2. [OpenSubtitles](https://www.opensubtitles.org/) User Name
 3. Password for above
-4. Enable downloads from Podnapsi
+4. Enable downloads from [Podnapsi](https://www.podnapisi.net/)
 5. Download from Addic7ed if enabled. Add Username/Password for access to download more subtitles during each run
 6. Username for above
 7. Password for above
