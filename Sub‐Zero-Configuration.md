@@ -121,7 +121,7 @@ To configure those, look
 5. Enable Sub-Zero channel.this will disable manual operation, but still allows Sub-Zero to work automatically
 6. Access PIN (any amount of numbers, 0-9)
    * Allows you to restrict access to SZ menu or configuration
-   * SZ needs to be restarted for this to take affect. See [[Adv. Channel menu|Advanced-usage#advanced]]
+   * SZ needs to be restarted for this to take affect. See [[Adv. Channel menu|Advanced-usage#advanced]] item 2
 7. Access PIN valid for minutes
    * How many minutes above PIN is valid in a session
 
