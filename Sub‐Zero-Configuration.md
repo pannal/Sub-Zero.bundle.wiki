@@ -49,8 +49,8 @@ To configure those, look
 ![Scores](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/Conf/Conf_Scores.png)
 
 1. Minimum score for TV-Show subtitle download (keep the default value for best results)
-  * When configured, what is the minimum score for subtitles to download them? Lower scored subtitles are not downloaded. See [here](https://github.com/pannal/Sub-Zero.bundle/wiki/Media-Score) for more info
-2. Minimum score for Movie download (keep the default value for best results): 
+   * When configured, what is the minimum score for subtitles to download them? Lower scored subtitles are not downloaded. See [here](https://github.com/pannal/Sub-Zero.bundle/wiki/Media-Score) for more info
+2. Minimum score for Movie download (keep the default value for best results)
    * When configured, what is the minimum score for subtitles to download them? Lower scored subtitles are not downloaded.See [here](https://github.com/pannal/Sub-Zero.bundle/wiki/Media-Score) for more info
 
 
