@@ -67,6 +67,16 @@ To configure those, look
    * "force non-HI": skip subtitles if the hearing impaired flag is set
 2. Remove Hearing Impaired tags from downloaded subtitles
 
+<a name="PostManipulate"></a>
+## Post Manipulation
+![Post Manipulation](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/Conf/Conf_After_Manipulation.png)
+
+1. Fix common whitespace/punctuation issues in subtitles
+2. Fix common OCR errors in downloaded subtitles
+3. Change colors of subtitles
+
+
+
 <a name="store"></a>
 
 ## Subtitles storage configuration
