@@ -29,7 +29,7 @@ To configure those, look
 ### [[here|Provider]]
 
 
-
+<a name="Scanning"></a>
 ## Scanning configuration
 ![Scanning](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/Conf/Conf_Scanning.png)
 
@@ -46,6 +46,9 @@ To configure those, look
    * Loose: Filename contains the media filename
    * Any: Pickup any file
 
+
+<a name="Scores"></a>
+## Scores configuration
 ![Scores](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/Conf/Conf_Scores.png)
 
 1. Minimum score for TV-Show subtitle download (keep the default value for best results)
