@@ -75,24 +75,22 @@ To configure those, look
 2. Fix common OCR errors in downloaded subtitles
 3. Change colors of subtitles
 
-
-
 <a name="store"></a>
-
 ## Subtitles storage configuration
-![Storage](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/Images/Settings-4-Store.png)
+![Storage](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/Conf/Conf_Storage.png)
 
-1. Normalize subtitle encoding to UTF-8 (UTF-8 encoding is needed by most Plex Players)
-2. Store subtitles next to media files (instead of metadata)
- * (default: current media file's folder) See [[Store as metadata or on filesystem|Store-as-metadata-or-on-filesystem]]
-3. Custom Subtitle folder: 
- * See [[Store as metadata or on filesystem|Store-as-metadata-or-on-filesystem]]
+1. Store subtitles next to media files (instead of metadata)
+   * (default: current media file's folder) See [[Store as metadata or on filesystem|Store-as-metadata-or-on-filesystem]]
+2. Subtitle format to convert and save as
+3. Subtitle folder: 
+   * See [[Store as metadata or on filesystem|Store-as-metadata-or-on-filesystem]]
 4. Custom Subtitle folder
- * See [[Store as metadata or on filesystem|Store-as-metadata-or-on-filesystem]]
+   * See [[Store as metadata or on filesystem|Store-as-metadata-or-on-filesystem]]
 5. Fall back to metadata storage if filesystem storage failed
- * If PMS is running on Linux, or on Windows as a service, it has to have read/write rights to media storage, in order to be able to scan/save subtitle files next to the media. If that fails, we can instead store in the PMS Library
+   * If PMS is running on Linux, or on Windows as a service, it has to have read/write rights to media storage, in order to be able to scan/save subtitle files next to the media. If that fails, we can instead store in the PMS Library
 6. When saving a subtitle file next to a media, set file permissions as configured
 7. When scanning a filestore, if we find subtitles for a media file that is non-existant, SZ will delete it
+8. On media playback: search for missing subtitles (refresh item)
 
 <a name="scheduler"></a>
 
