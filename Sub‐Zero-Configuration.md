@@ -110,7 +110,7 @@ To configure those, look
 <a name="develop"></a>
 <a name="advanced"></a>
 ## Advanced configuration
-![Advanced](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/Conf/Conf_Adv1.png)
+![Advanced1](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/Conf/Conf_Adv1.png)
 
 1. Amount of data to store for the history
 2. How many download tries per subtitle (on timeout or error): How often should we retry a failed subtitle download?
@@ -120,9 +120,12 @@ To configure those, look
 <a name="EnableChannel"></a>
 5. Enable Sub-Zero channel.this will disable manual operation, but still allows Sub-Zero to work automatically
 6. Access PIN (any amount of numbers, 0-9)
-   * TODO PANNI
+   * Allows you to restrict access to SZ menu or configuration
+   * SZ needs to be restarted for this to take affect. See [[Adv. Channel menu|Advanced-usage#advanced]]
 7. Access PIN valid for minutes
-   * How many minutes above PIN is valid in a session 
+   * How many minutes above PIN is valid in a session
+
+![Advanced2](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/Conf/Conf_Adv2.png)
 
 6. Call this executable upon successful subtitle download
  * Here you can specify a file to be executed after SZ finish downloading a subtitle
