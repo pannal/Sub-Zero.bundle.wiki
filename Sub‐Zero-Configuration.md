@@ -115,7 +115,7 @@ To configure those, look
 1. Amount of data to store for the history
 2. How many download tries per subtitle (on timeout or error): How often should we retry a failed subtitle download?
 3. Ignore folders (...)
- * If a folder contains one of the files named `subzero.ignore`, `.subzero.ignore`, `.nosz`, don't process them. This applies to sections/libraries, movies, series, seasons, episodes
+   * If a folder contains one of the files named `subzero.ignore`, `.subzero.ignore`, `.nosz`, don't process them. This applies to sections/libraries, movies, series, seasons, episodes
 4. Ignore anything in the following paths (comma-separated)
 <a name="EnableChannel"></a>
 5. Enable Sub-Zero channel.this will disable manual operation, but still allows Sub-Zero to work automatically
