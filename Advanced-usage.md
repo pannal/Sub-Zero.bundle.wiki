@@ -11,6 +11,7 @@ You can find all available routes by querying http://plex_ip:32400/video/subzero
 
 To lookup your personal token, take a peak [here](https://support.plex.tv/hc/en-us/articles/204059436)
 
+<a name="advanced"></a>
 ## Adv. Channel menu
 
 In the Advanced channel menu, you'll see the following:
