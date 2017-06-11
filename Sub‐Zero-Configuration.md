@@ -127,17 +127,18 @@ To configure those, look
 
 ![Advanced2](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/Conf/Conf_Adv2.png)
 
-6. Call this executable upon successful subtitle download
- * Here you can specify a file to be executed after SZ finish downloading a subtitle
- * Available parameters: `%(subtitle_language)s %(subtitle_path)s %(subtitle_filename)s %(provider)s %(score)s %(storage)s %(series_id)s %(series)s %(title)s %(section)s %(filename)s %(path)s %(folder)s %(season_id)s %(type)s %(id)s %(season)s`
-7. Check for correct folder permissions of every library on plugin start
- * if enabled, SZ checks for write permissions of your library folders and warns about them in the plugin channel
-8. How verbose should the logging be?: 
- * Controls how much info SZ writes into the log files (default: only warnings) - this is decoupled from your PMS 
-9. Log to console (for development/debugging): 
- * You know when you need it
-10. Help the developers collecting anonymous usage statistics
- * Helps in planning new features
+1. Call this executable upon successful subtitle download
+   * Here you can specify a file to be executed after SZ finish downloading a subtitle
+   * Available parameters: `%(subtitle_language)s %(subtitle_path)s %(subtitle_filename)s %(provider)s %(score)s %(storage)s %(series_id)s %(series)s %(title)s %(section)s %(filename)s %(path)s %(folder)s %(season_id)s %(type)s %(id)s %(season)s`
+2. Check for correct folder permissions of every library on plugin start
+   * if enabled, SZ checks for write permissions of your library folders and warns about them in the plugin channel
+3. How verbose should the logging be?: 
+   * Controls how much info SZ writes into the log files (default: only warnings) - this is decoupled from your PMS 
+4. Log subtitle modification (debug)
+5. Log to console (for development/debugging): 
+   * You know when you need it
+6. Help the developers collecting anonymous usage statistics
+   * Helps in planning new features
 
 [[Next page|User-Guide]]
 
