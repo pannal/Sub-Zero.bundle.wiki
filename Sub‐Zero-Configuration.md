@@ -34,17 +34,22 @@ To configure those, look
 ![Scanning](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/Conf/Conf_Scanning.png)
 
 1. I keep the exact (release-) filename of my media files: 
- * If you don't rename your media files automatically or manually and keep the original release's file names, enabling this option may help finding suitable subtitles for your media. Otherwise: disable this.
+   * If you don't rename your media files automatically or manually and keep the original release's file names, enabling this option may help finding suitable subtitles for your media. Otherwise: disable this.
 2. Scan: Include embedded subtitles: 
- * When enabled, subliminal finds embedded subtitles (ignoring forced) that are already present within the media file.
+   * When enabled, subliminal finds embedded subtitles (ignoring forced) that are already present within the media file.
 3. Scan: Include external subtitles: 
- * When enabled, subliminal finds subtitles located near the media file (or in the configured sub-folder) on the filesystem. (SideCars)
+   * When enabled, subliminal finds subtitles located near the media file (or in the configured sub-folder) on the filesystem. (SideCars)
 4. Scan: include "exotic" embedded or external subtitle formats (anything else than .srt/.ssa/.ass)
- * Enabling this if you got subtitles in other formats than above, but do note, that they most likely req. transcoding
+   * Enabling this if you got subtitles in other formats than above, but do note, that they most likely req. transcoding
 5. Scan: Which external subtitles should be picked up
- * Exact: Only is media file and subtitles are named identical
- * Loose: Filename contains the media filename
- * Any: Pickup any file
+   * Exact: Only is media file and subtitles are named identical
+   * Loose: Filename contains the media filename
+   * Any: Pickup any file
+
+
+
+
+
 
 
 
