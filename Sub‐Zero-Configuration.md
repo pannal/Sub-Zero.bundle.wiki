@@ -46,7 +46,6 @@ To configure those, look
    * Loose: Filename contains the media filename
    * Any: Pickup any file
 
-
 <a name="Scores"></a>
 ## Scores configuration
 ![Scores](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/Conf/Conf_Scores.png)
@@ -110,9 +109,8 @@ To configure those, look
 
 <a name="develop"></a>
 <a name="advanced"></a>
-
 ## Advanced configuration
-![Advanced](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/Images/Settings-6-Misc.png)
+![Advanced](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/Conf/Conf_Adv1.png)
 
 1. Amount of data to store for the history
 2. How many download tries per subtitle (on timeout or error): How often should we retry a failed subtitle download?
@@ -121,6 +119,11 @@ To configure those, look
 4. Ignore anything in the following paths (comma-separated)
 <a name="EnableChannel"></a>
 5. Enable Sub-Zero channel.this will disable manual operation, but still allows Sub-Zero to work automatically
+6. Access PIN (any amount of numbers, 0-9)
+   * TODO PANNI
+7. Access PIN valid for minutes
+   * How many minutes above PIN is valid in a session 
+
 6. Call this executable upon successful subtitle download
  * Here you can specify a file to be executed after SZ finish downloading a subtitle
  * Available parameters: `%(subtitle_language)s %(subtitle_path)s %(subtitle_filename)s %(provider)s %(score)s %(storage)s %(series_id)s %(series)s %(title)s %(section)s %(filename)s %(path)s %(folder)s %(season_id)s %(type)s %(id)s %(season)s`
