@@ -46,19 +46,15 @@ To configure those, look
    * Loose: Filename contains the media filename
    * Any: Pickup any file
 
+![Scores](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/Conf/Conf_Scores.png)
+
+1. Minimum score for TV-Show subtitle download (keep the default value for best results): 
+   * When configured, what is the minimum score for subtitles to download them? Lower scored subtitles are not downloaded. See [here](https://github.com/pannal/Sub-Zero.bundle/wiki/Media-Score) for more info
+2. Minimum score for Movie download (keep the default value for best results): 
+   * When configured, what is the minimum score for subtitles to download them? Lower scored subtitles are not downloaded.See [here](https://github.com/pannal/Sub-Zero.bundle/wiki/Media-Score) for more info
 
 
 
-
-
-
-
-
-5. Scores
- * Minimum score for TV-Show subtitle download (keep the default value for best results): 
-  * When configured, what is the minimum score for subtitles to download them? Lower scored subtitles are not downloaded. See [here](https://github.com/pannal/Sub-Zero.bundle/wiki/Media-Score) for more info
- * Minimum score for Movie download (keep the default value for best results): 
-  * When configured, what is the minimum score for subtitles to download them? Lower scored subtitles are not downloaded.See [here](https://github.com/pannal/Sub-Zero.bundle/wiki/Media-Score) for more info
 6. Download hearing impaired subtitles:
  * "prefer": score subtitles for hearing impaired higher
  * "don't prefer": score subtitles for hearing impaired lower
