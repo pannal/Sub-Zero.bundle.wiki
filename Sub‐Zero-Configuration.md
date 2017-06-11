@@ -93,19 +93,20 @@ To configure those, look
 8. On media playback: search for missing subtitles (refresh item)
 
 <a name="scheduler"></a>
-
 ## Scheduler configuration
-![Scheduler](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/Images/Settings-5-Scheduler.png)
+![Scheduler](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/Conf/Conf_Schedule.png)
 
 1. Scheduler: Periodically search for recent items with missing subtitles
- * Here you can specify a scheduled interval, where SZ can catch up on missing subs
-2. Item age to be considered recent: 
- * The "Search for missing subtitles"-task only considers those items in the recently-added list, that are at most this old
-3. Scheduler:
-Periodically search for recent items with missing subtitles: 
- * self-explanatory, executes the task "Search for missing subtitles" from the channel menu regularly. Configure how often it should do that. For the average library 6 hours minimum is recommended, to not hammer the providers too heavily, since this could cause you to be banned for a period of time
-4. Scheduler: Days to search for better subtitles (max: 30 days)
-5. Scheduler: Overwrite manually selected subtitles when better found
+   * Here you can specify a scheduled interval, where SZ can catch up on missing subs
+2. Scheduler: Recent items to consider per library 
+   * The "Search for missing subtitles"-task only considers those items in the recently-added list, that are at most this old
+3. Scheduler: Recent items to consider per library
+   * Limit the above search per library
+4. Scheduler: Periodically search for better subtitles
+5. Scheduler: Days to search for better subtitles (max: 30 days)
+6. Scheduler: Overwrite manually selected subtitles when better found
+7. Scheduler: Overwrite subtitles with non-default subtitle modifications when better found
+   * If you made a special modification to a subtitle, then override regardless, if a better one is found
 
 <a name="develop"></a>
 <a name="advanced"></a>
