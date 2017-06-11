@@ -56,13 +56,16 @@ To configure those, look
 2. Minimum score for Movie download (keep the default value for best results)
    * When configured, what is the minimum score for subtitles to download them? Lower scored subtitles are not downloaded.See [here](https://github.com/pannal/Sub-Zero.bundle/wiki/Media-Score) for more info
 
+<a name="HI"></a>
+## Hearing Impeared configuration
+![HI](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/Conf/Conf_HI.png)
 
-
-6. Download hearing impaired subtitles:
- * "prefer": score subtitles for hearing impaired higher
- * "don't prefer": score subtitles for hearing impaired lower
- * "force HI": skip subtitles if the hearing impaired flag isn't set
- * "force non-HI": skip subtitles if the hearing impaired flag is set
+1. Download hearing impaired subtitles:
+   * "prefer": score subtitles for hearing impaired higher
+   * "don't prefer": score subtitles for hearing impaired lower
+   * "force HI": skip subtitles if the hearing impaired flag isn't set
+   * "force non-HI": skip subtitles if the hearing impaired flag is set
+2. Remove Hearing Impaired tags from downloaded subtitles
 
 <a name="store"></a>
 
