@@ -132,6 +132,7 @@ To configure those, look
    * Available parameters: `%(subtitle_language)s %(subtitle_path)s %(subtitle_filename)s %(provider)s %(score)s %(storage)s %(series_id)s %(series)s %(title)s %(section)s %(filename)s %(path)s %(folder)s %(season_id)s %(type)s %(id)s %(season)s`
 2. Check for correct folder permissions of every library on plugin start
    * if enabled, SZ checks for write permissions of your library folders and warns about them in the plugin channel
+<a name="loglevel"></a>
 3. How verbose should the logging be?: 
    * Controls how much info SZ writes into the log files (default: only warnings) - this is decoupled from your PMS 
 4. Log subtitle modification (debug)
