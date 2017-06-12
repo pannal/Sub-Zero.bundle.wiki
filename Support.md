@@ -4,7 +4,7 @@ If you have a question about Sub-Zero, please post a question in the [forum supp
 
 Another option to get support for SZ is by joining the [SZ Slack Team](https://szslack.fragstore.net).
 
-Also note, that you might be asked to provide logs, and if so, make sure that the [[logging level|Sub‐Zero-Configuration#wiki-develop]] is set to DEBUG.
+Also note, that you might be asked to provide logs, and if so, make sure that the [[logging level|Sub‐Zero-Configuration#loglevel]] is set to DEBUG.
 
 To locate the log files, look [[here|Logs]]
 
