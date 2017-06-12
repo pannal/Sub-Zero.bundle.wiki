@@ -135,6 +135,7 @@ To configure those, look
 3. How verbose should the logging be?: 
    * Controls how much info SZ writes into the log files (default: only warnings) - this is decoupled from your PMS 
 4. Log subtitle modification (debug)
+<a name="console-logging"></a>
 5. Log to console (for development/debugging): 
    * You know when you need it
 6. Help the developers collecting anonymous usage statistics
