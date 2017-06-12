@@ -9,7 +9,7 @@ Have a look at the subtitle example for a movie named `The.Movie.2016.1080.BluRa
 
 The more matching metadata between a filename and a subtitle, the higher the subtitle score, and the higher the likeliness, that a subtitle is "good" for your file.
 
-You can see how matching is done by setting [SZ's `log_level` setting to `DEBUG`](Sub‐Zero-Configuration#advanced-configuration) and studying the log files.
+You can see how matching is done by setting [SZ's `log_level` setting to `DEBUG`](Sub‐Zero-Configuration#loglevel) and studying the log files.
 
 **In short: renaming a media file while dropping info about its content (codecs, formats, language, year ...) will lower the quality of subtitles you get, or even stop you from getting any subtitles at all, depending on your minimum score for episodes or movie subtitles. You can rename the files to your liking, though. "Guessit", which is used by SZ for detecting info from the filename, is pretty smart.**
 
