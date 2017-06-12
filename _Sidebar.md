@@ -8,3 +8,4 @@
 * [[Developers Corner|Developers-Corner]]
 * [[Support|Support]]
 * [[License|License]]
+* [[Donate|Donate]]
