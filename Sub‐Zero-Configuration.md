@@ -56,7 +56,7 @@ To configure those, look
    * When configured, what is the minimum score for subtitles to download them? Lower scored subtitles are not downloaded.See [here](https://github.com/pannal/Sub-Zero.bundle/wiki/Media-Score) for more info
 
 <a name="HI"></a>
-## Hearing Impeared configuration
+## Hearing Impaired configuration
 ![HI](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/Conf/Conf_HI.png)
 
 1. Download hearing impaired subtitles:
