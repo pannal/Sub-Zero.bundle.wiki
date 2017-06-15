@@ -30,7 +30,7 @@ The Channel menu will then show, and we'll go through that in a few steps:
 ![Settings](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/GUI/MainMenu/GUI_Menu1.png)
 
 1. On Deck Items
-    * shows On Deck media (returned by the Plex API), allowing you to [[manipulate|Media]] the existing, or list available subtitles
+    * shows On Deck media (returned by the Plex API, and only for the owner of the PMS), allowing you to [[manipulate|Media]] the existing, or list available subtitles
 2. Recently-added Items
     * same as above, but for Recently Added Items
 3. Items with missing subtitles
