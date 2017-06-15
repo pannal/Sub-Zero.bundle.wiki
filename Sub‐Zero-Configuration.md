@@ -1,5 +1,3 @@
-#TODO: Fix this page with new pics
-
 <a name="top"></a>
 # Accessing the configuration
 
