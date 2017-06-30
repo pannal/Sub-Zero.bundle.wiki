@@ -1,6 +1,6 @@
 # Welcome to the Sub-Zero wiki!
 
-## ATTENTION: THE WIKI IS ALREADY COVERING THE UNRELEASED 2.0 VERSION, NOT 1.4!
+# Wiki-version: 2.0
 
 [![](https://img.shields.io/github/release/pannal/Sub-Zero.bundle.svg?style=flat)](https://github.com/pannal/Sub-Zero.bundle/releases) [![Maintenance](https://img.shields.io/maintenance/yes/2017.svg)]()
 
