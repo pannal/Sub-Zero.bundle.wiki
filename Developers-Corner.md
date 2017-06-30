@@ -7,12 +7,13 @@ In order to allow your development to not be overwritten automatically by the Pl
 
 ### Manual/Development/Testing Installation
 
+* stop your Plex Media Server
 * go to `Library/Application Support/Plex Media Server/Plug-ins/`
 * `rm -r Sub-Zero.bundle` (remove the folder if it already exists) (If running windows, simply delete the directory from Explorer)
 * get the release you want from [https://github.com/pannal/Sub-Zero.bundle/releases/](https://github.com/pannal/Sub-Zero.bundle/releases/)
 * unzip the release into `Library/Application Support/Plex Media Server/Plug-ins/`
 * edit `Contents/Info.plist` and set `<key>PlexPluginDevMode</key>`'s value to `<string>1</string>` to avoid automatic updates with the stable release to your manual installation
-* restart your plex media server!!!
+* start your Plex Media Server
 
 ### Logging to console:
 
