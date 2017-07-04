@@ -2,7 +2,7 @@
 
 A score of a subtitle is determined by the matching components of the media metadata (from the filename and the PMS) against the available subtitle info (depends on the provider). If your minimum movie score setting in SZ is too high and the info contained in the filename or metadata amounts to less than the score, the subtitles found on any provider won't match.
 
-Since version 2.0 matching doesn't only rely on the filename that much, but also fills missing info from the PMS metadata. Keep in mind that if you rename your media files, please keep the format information (like HDTV, WEB-DL, BluRay, etc.).
+Since version 2.0 matching doesn't only rely on the filename that much, but also fills missing info from the PMS metadata. **Keep in mind that if you rename your media files, please keep the format information (like HDTV, WEB-DL, BluRay, etc.).**
 
 This is the basis of the score determination for a subtitle of a [movie](https://github.com/pannal/Sub-Zero.bundle/blob/master/Contents/Libraries/Shared/subliminal/video.py#L202), and this for an [episode](https://github.com/pannal/Sub-Zero.bundle/blob/master/Contents/Libraries/Shared/subliminal/video.py#L141).
 
