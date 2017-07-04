@@ -1,4 +1,4 @@
-### Simple answer: SZ matches filenames against subtitle info. Keeping the format (HDTV, WEB-DL, BluRay, etc.) is most important for correct matching.
+### Simple answer: SZ matches filenames and PMS metadata against subtitle info. Keeping the format (HDTV, WEB-DL, BluRay, etc.) is most important for correct matching.
 
 A score of a subtitle is determined by the matching components of the media metadata (from the filename and the PMS) against the available subtitle info (depends on the provider). If your minimum movie score setting in SZ is too high and the info contained in the filename or metadata amounts to less than the score, the subtitles found on any provider won't match.
 
