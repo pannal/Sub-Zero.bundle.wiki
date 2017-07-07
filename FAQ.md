@@ -45,4 +45,7 @@ Due to the nature of OpenSubtitles one can add `Moviename Blabla Subtitle HEHEHE
 Your PythonPath may include your system python.<br>
 Please [follow this to fix the issue](https://forums.plex.tv/discussion/209304/suggestion-debian-packages-and-pythonpath).
 
+### Addic7ed only returns subtitles for a single language
+Be sure to set your [Addic7ed account's language settings](http://www.addic7ed.com/panel_edit_profile.php) to `all`.
+
 [[Back to main page|Home]]
