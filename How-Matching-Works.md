@@ -12,6 +12,4 @@ The more matching data between a filename/PMS metadata and a subtitle, the highe
 
 You can see how matching is done by setting [SZ's `log_level` setting to `DEBUG`](Sub‐Zero-Configuration#loglevel) and studying the log files.
 
-[Original Forum Post](https://forums.plex.tv/discussion/comment/1234850/#Comment_1234850)
-
 [[Back to main page|Home]]
