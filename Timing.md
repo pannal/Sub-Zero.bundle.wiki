@@ -1,4 +1,5 @@
-Here you can add an offset to a downloaded subtitle
+Here you can add an offset to a downloaded subtitle.
+
 Select the desired offset, and Sub-Zero will adjust the subtitle accordingly
 
 
