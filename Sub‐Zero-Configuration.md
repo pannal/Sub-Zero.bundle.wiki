@@ -40,9 +40,9 @@ To configure those, look
 4. Scan: include "exotic" embedded or external subtitle formats (anything else than .srt/.ssa/.ass)
    * Enabling this if you got subtitles in other formats than above, but do note, that they most likely req. transcoding
 5. Scan: Which external subtitles should be picked up
-   * Exact: Only is media file and subtitles are named identical
-   * Loose: Filename contains the media filename
-   * Any: Pickup any file
+   * Exact: Only if media file and subtitle files are named identically
+   * Loose: Subtitle filename contains the media filename
+   * Any: Pickup any subtitle file present
 
 <a name="Scores"></a>
 ## Scores configuration
