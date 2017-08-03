@@ -1,5 +1,3 @@
-**TODO PAGE DONE...REMOVE THIS LINE WHEN GOING ONLINE**
-
 # Preface
 When you are reading this page, we assume, that you already [[installed|Installation]] and [[configured|Configuration]] Sub-Zero, and if not, then please do that first.
 
