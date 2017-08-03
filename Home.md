@@ -1,9 +1,11 @@
 # Welcome to the Sub-Zero wiki!
 
 ## Wiki-version: 2.0
-## Attention: If you don't include the source/format (HDTV, BluRay, etc.) in your TV media file names, lower the minimum TV score to 330, otherwise you get no subtitles!
+## Attention: 
+If you don't include the source/format (HDTV, BluRay, etc.) in your TV media file names, lower the minimum TV score to 330, otherwise you get no subtitles!
 
-## Attention Windows users: Everyone with PMS on Windows with a Windows username with special characters: Sub-Zero won't run for you unless you change your PMS metadata folder location to something without special characters in it.
+## Attention Windows users: 
+Everyone with PMS on Windows with a Windows username with special characters: Sub-Zero won't run for you unless you change your PMS metadata folder location to something without special characters in it.
 
 This is imposed effect by PMS framework subsystem. Please [visit here](https://support.plex.tv/hc/en-us/articles/200289496-General "visit here") (`Windows Specific Settings`) or [here](https://forums.plex.tv/discussion/147651/how-to-change-location-of-plex-media-server-data-files "here") to do so.
 
