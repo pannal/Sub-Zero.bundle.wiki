@@ -4,6 +4,8 @@
 ## Attention: 
 If you don't include the source/format (HDTV, BluRay, etc.) in your TV media file names, lower the minimum TV score to 330, otherwise you get no subtitles!
 
+## DO YOU HAVE PERMISSION ERRORS AND USE QUICKBOX? Look here: #391
+
 [![](https://img.shields.io/github/release/pannal/Sub-Zero.bundle.svg?style=flat)](https://github.com/pannal/Sub-Zero.bundle/releases) [![Maintenance](https://img.shields.io/maintenance/yes/2017.svg)]()
 
 ![Logo](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/subzero.gif)
