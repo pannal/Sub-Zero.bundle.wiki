@@ -10,6 +10,7 @@ In your Plex library press the little cog and select "Refresh All Metadata" ([mo
 
 ![Finding Refresh All Button](https://support.plex.tv/hc/article_attachments/115011492668/mceclip4.png)
 
+<a name="Q3"></a>
 ### Q3: Sub-Zero complains about permissions
 your library folders should be writable by the user your Plex server runs as
   * to make your PMS user own your example library folder `/path/to/library`
@@ -20,26 +21,29 @@ If running [QuickBox](https://quickbox.io/), then:
 * In a terminal, type: `apt-get install acl`
 * Then [Follow](https://quickbox.io/ufaqs/plex-cannot-readwrite-my-media-directory/) 
 
-
-
+<a name="Q4"></a>
 ### Q4: After I install Sub-Zero it finds some but not all subtitles for my media
 
 [[You might be hitting rate-limits if you search a large library|User-Guide#attention-on-the-initial-refresh]]
 
+<a name="Q5"></a>
 ### Q5: Sub-Zero Reports "Please enable me; currently I do nothing"
 
 Locate your [Plex Meta-Data Agents](https://support.plex.tv/hc/en-us/articles/200241558-Agents) settings, and you will see a new source available for Sub-Zero. As of writing, this Sub-Zero meta-data source is found on libraries of type "Movies" or "Shows". See [[this page|Agent-configuration]] for more info
 
+<a name="Q6"></a>
 ### Q6: Sub-Zero doesn't find any or wrong subtitles for my media
 
 Although SZ tries to be smart, folder/file-naming may be your issue. See [[How Matching Works|How-Matching-Works]] for more info.
 
 Also you may want to [[adjust the scoring system|Media-Score]].
 
+<a name="Q7"></a>
 ### Q7: Where are the logs
 
 See [[Logs|Logs]]
 
+<a name="Q8"></a>
 ### Q8: What is the "I keep the exact release title" setting?
 
 It's a special case for OpenSubtitles. They support matching for an exact filename (they call it tag match). When the option is turned on, SZ also tries the exact match (in addition to a hash based match), and if found, scores it the same as an exact hash match.<br><br>
@@ -48,11 +52,13 @@ But consider this: You've got release name `Blabla.2015.x264-GROUP.mkv` and you 
 But as the tag match is treated the same as a hash match, the sanity checks are applied as well, which may help enough to not get any wrong subtitles.<br><br>
 Due to the nature of OpenSubtitles one can add `Moviename Blabla Subtitle HEHEHE` as a subtitle name and specify multiple movie hashes, and alternative file names (tags), which may match your local file. The feature was added because Sub-Zero can't determine enough info from `Moviename Blabla Subtitle HEHEHE` because the uploader was lazy, but it may find the full filename in the alternative names list.
 
+<a name="Q9"></a>
 ### Q9: DistributionNotFound Error
 
 Your PythonPath may include your system python.<br>
 Please [follow this to fix the issue](https://forums.plex.tv/discussion/209304/suggestion-debian-packages-and-pythonpath).
 
+<a name="Q10"></a>
 ### Q10: Addic7ed only returns subtitles for a single language
 Be sure to set your [Addic7ed account's language settings](http://www.addic7ed.com/panel_edit_profile.php) to `all`.
 
