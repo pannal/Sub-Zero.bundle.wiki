@@ -1,7 +1,9 @@
+<a name="Q1"></a>
 ### Q1: Sub-Zero is not visible among the channels
 Most likely, channel mode has been disabled. See [[EnableChannel|Sub‐Zero Configuration#advanced-configuration]]
 If so, go to `Settings/Agents` of your server, and select the `Movies/Plex Movie` tab. In there, you'll find an entry for Sub-Zero, and can press the gear icon to launch the settings of it
 
+<a name="Q2"></a>
 ### Q2: I'm running the plugin for the first time and want to have subtitles for all of my old items
 
 In your Plex library press the little cog and select "Refresh All Metadata" ([more info](https://support.plex.tv/hc/en-us/articles/200392106)). This will re-download the library's metadata (e.g. posters, descriptions, subtitles, and other info) from the internet. Note that large libraries might run into API usage limits imposed by the various subtitle provider websites, you will just need to be patient until the scheduler runs another full search. 
