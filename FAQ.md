@@ -14,6 +14,12 @@ your library folders should be writable by the user your Plex server runs as
   * run ```chown -R `ps aux |grep -m1 com.plexapp.system |cut -f1 -d " " /path/to/library` ```
   * while your PMS is running, on your own risk
 
+If running [QuickBox](https://quickbox.io/), then:
+* In a terminal, type: `apt-get install acl`
+* Then [Follow](https://quickbox.io/ufaqs/plex-cannot-readwrite-my-media-directory/) 
+
+
+
 ### Q4: After I install Sub-Zero it finds some but not all subtitles for my media
 
 [[You might be hitting rate-limits if you search a large library|User-Guide#attention-on-the-initial-refresh]]
