@@ -12,7 +12,7 @@
 
 
 ## With Git
-- install git for your platform and make sure you can run `git --help` inside the command line of your choice
+- install [git](https://git-scm.com/) for your platform and make sure you can run `git --help` inside the command line of your choice
 - `git clone https://github.com/pannal/Sub-Zero.bundle.git` into your PMS plugins folder
 - `git checkout develop-2.1`
 - done
