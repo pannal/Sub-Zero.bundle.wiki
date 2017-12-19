@@ -25,6 +25,6 @@ To have a slightly detailed overview of your Plex media environment, please [fil
 
 To answer the second "question", you have to have 2.1 beta running (see above), then restart your PMS once. After that you'll have a `com.plexapp.agents.subzero.log` file inside your `PMS Plugin Logs` folder. If not, ask in the beta channel.
 
-Open it and search for `--- SZ Config-Debug ---`. Copy everything from `--- SZ Config-Debug ---` to `-----------------------` into the form.
+Open it and search for `--- SZ Config-Debug ---`. Copy everything between `--- SZ Config-Debug ---` to `-----------------------` into the form.
 
 Happy testing!
