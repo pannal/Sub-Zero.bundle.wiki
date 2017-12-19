@@ -23,6 +23,8 @@ Once you've done that, you can simply use `git pull` to receive updates from the
 # Pre-Beta info submission
 To have a slightly detailed overview of your Plex media environment, please [fill out this form](https://goo.gl/forms/7k3Bq4uhx2PC2gln1).
 
-To answer the second "question", you have to have 2.1 beta running (see above), then restart your PMS once. After that you'll have a `com.plexapp.agents.subzero.log` file inside your `PMS Plugin Logs` folder. Open it and search for `--- SZ Config-Debug ---`. Copy everything from `--- SZ Config-Debug ---` to `-----------------------` into the form.
+To answer the second "question", you have to have 2.1 beta running (see above), then restart your PMS once. After that you'll have a `com.plexapp.agents.subzero.log` file inside your `PMS Plugin Logs` folder. If not, ask in the beta channel.
+
+Open it and search for `--- SZ Config-Debug ---`. Copy everything from `--- SZ Config-Debug ---` to `-----------------------` into the form.
 
 Happy testing!
