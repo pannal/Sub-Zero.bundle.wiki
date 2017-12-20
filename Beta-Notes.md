@@ -2,6 +2,7 @@
 - PMS: Plex Media Server
 - SZ: Sub-Zero
 - beta branch: develop-2.1
+- logs: https://github.com/pannal/Sub-Zero.bundle/wiki/Logs
 
 # How do I get Beta 2.1?
 
