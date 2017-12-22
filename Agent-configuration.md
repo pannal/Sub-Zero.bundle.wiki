@@ -18,6 +18,8 @@ Select as below:
 
 Then repeat the Movies task for the Shows, doing the same
 
+#### Please make sure the library's primary agent is set to one you enabled Sub-Zero for!
+
 [[Next page|Sub‐Zero-Configuration]]
 
 [[Back to main page|Home]]
