@@ -19,24 +19,24 @@ If Sub-Zero is running on Linux, it is recommended to have the `attr` package to
 
 If you use a combination of Filebot and Sonarr/Radarr, this refiner will try to access Filebot's extended attributes, then it will query Sonarr/Radarr if Filebot did not rename the file.
 
-# `sz_meta` index files
+# `file_info` index files
 
 If you use Filebot and Plex accesses its media files over a network share (e.g. smb), extended attribute fetching may not work. In that case, or if you have another renaming workflow, you can still use Sub-Zero. 
 
-If the option is checked, Sub-Zero will look for a file named `sz_meta` or `.sz_meta` containing information about the original filenames in the following format:
- - `sz_meta`/`.sz_meta` file sits next to media files
- - One `sz_meta` file per folder, only referencing "sister" media files in the same folder
- - One entry per line in `sz_meta` file
+If the option is checked, Sub-Zero will look for a file named `file_info` or `.file_info` containing information about the original filenames in the following format:
+ - `file_info`/`.file_info` file sits next to media files
+ - One `file_info` file per folder, only referencing "sister" media files in the same folder
+ - One entry per line in `file_info` file
  - Each line consists of the following information: `new filename.ext="old.filename.ext"`
 
 ### Example
 #### Directory Structure
 ▼ Show  
 — ▼ Season 1  
-——— .sz_meta  
+——— .file_info  
 ——— Show - S01E01 - Hello World.mkv  
 ——— Show - S01E02 - Goodbye World.mkv  
 
-#### `.sz_meta` Contents
+#### `.file_info` Contents
 Show - S01E01 - Hello World.mkv="show.S01E01.720p.HDTV.x264-KILLERS"  
 Show - S01E02 - Goodbye World.mkv="show.s01e02.1080p.WEB-DL.H.264-VISUM"  
