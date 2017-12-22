@@ -1,0 +1,42 @@
+With the release of Sub-Zero 2.1, several procedures have been implemented to retrieve more information about renamed files.
+
+# Sonarr/Radarr
+
+If you use Sonarr or Radarr, you will need: 
+ - App URL (including URL base if set). Example: http://127.0.0.1:8989/sonarr
+ - API key (you can get this at Sonarr or Radarr's general settings page).
+
+Once you have filled out this information (and saved it), Sub-Zero will query these apps to retrieve the source and release group of your renamed files.
+
+# Filebot
+
+If you use Filebot, you're all set! Filebot stores the original filename, along with some extra metadata, in each file's extended attributes. 
+
+#### Note about extended attribute fetching
+If Sub-Zero is running on Linux, it is advised to download the `attr` package to view extended attributes more efficiently. 
+
+# Sonarr/Radarr/Filebot
+
+If you use a combination of Filebot and Sonarr/Radarr, this refiner will try to access Filebot's extended attributes, then it will query Sonarr/Radarr if Filebot did not rename the file.
+
+# `sz_meta` index files
+
+If you use Filebot and Plex accesses its media files over a network share (e.g. smb), extended attribute fetching may not work. In that case, or if you have another renaming workflow, you can still use Sub-Zero. 
+
+If the option is checked, Sub-Zero will look for a file named `sz_meta` or `.sz_meta` containing information about the original filenames in the following format:
+ - `sz_meta`/`.sz_meta` file sits next to media files
+ - One `sz_meta` file per folder, only referencing "sister" media files in the same folder
+ - One entry per line in `sz_meta` file
+ - Each line consists of the following information: `new filename.ext="old.filename.ext"`
+
+### Example
+#### Directory Structure
+▼ Show  
+— ▼ Season 1  
+——— .sz_meta  
+——— Show - S01E01 - Hello World.mkv  
+——— Show - S01E02 - Goodbye World.mkv  
+
+#### `.sz_meta` Contents
+Show - S01E01 - Hello World.mkv="show.S01E01.720p.HDTV.x264-KILLERS"  
+Show - S01E02 - Goodbye World.mkv="show.s01e02.1080p.WEB-DL.H.264-VISUM"  
