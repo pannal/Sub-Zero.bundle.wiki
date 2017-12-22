@@ -18,7 +18,7 @@ Select as below:
 
 Then repeat the Movies task for the Shows, doing the same
 
-#### Please make sure your libraries' primary agent is set to one you enabled Sub-Zero for!
+#### Please make sure your libraries' [primary agent](https://support.plex.tv/hc/en-us/articles/200241558) is set to one you enabled Sub-Zero for!
 
 [[Next page|Sub‐Zero-Configuration]]
 
