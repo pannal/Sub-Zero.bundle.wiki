@@ -15,7 +15,7 @@
 - `git checkout develop-2.1`
 - done
 
-Once you've done that, you can simply use `git pull` to receive updates from the beta branch, then restart your PMS or go to the SZ advanced menu and restart the plugin.
+Once you've done that, you can simply use `git pull --recurse-submodules && git submodule update --remote` to receive updates from the beta branch, then restart your PMS or go to the SZ advanced menu and restart the plugin.
 
 ## Without Git (harder for you because you'll need to do the following every time you want to update)
 - Follow the manual installation routine from [here](Developers-Corner#manualdevelopmenttesting-installation)
