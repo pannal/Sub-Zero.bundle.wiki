@@ -10,12 +10,12 @@
 - install [git](https://git-scm.com/) for your platform and make sure you can run `git --help` inside the command line of your choice
 - stop your PMS
 - delete `Sub-Zero.bundle` inside your [plugins folder](https://support.plex.tv/hc/en-us/articles/202915258-Where-is-the-Plex-Media-Server-data-directory-located-)
-- `git clone --recursive https://github.com/pannal/Sub-Zero.bundle.git` into your PMS plugins folder
+- `git clone https://github.com/pannal/Sub-Zero.bundle.git` into your PMS plugins folder
 - `cd Sub-Zero.bundle`
 - `git checkout develop-2.1`
 - done
 
-Once you've done that, you can simply use `git pull --recurse-submodules && git submodule update --remote` to receive updates from the beta branch, then restart your PMS or go to the SZ advanced menu and restart the plugin.
+Once you've done that, you can simply use `git pull` to receive updates from the beta branch, then restart your PMS or go to the SZ advanced menu and restart the plugin.
 
 ## Without Git (harder for you because you'll need to do the following every time you want to update)
 - Follow the manual installation routine from [here](Developers-Corner#manualdevelopmenttesting-installation)
