@@ -10,7 +10,7 @@
 - install [git](https://git-scm.com/) for your platform and make sure you can run `git --help` inside the command line of your choice
 - stop your PMS
 - delete `Sub-Zero.bundle` inside your [plugins folder](https://support.plex.tv/hc/en-us/articles/202915258-Where-is-the-Plex-Media-Server-data-directory-located-)
-- `git clone https://github.com/pannal/Sub-Zero.bundle.git` into your PMS plugins folder
+- `git clone --recursive https://github.com/pannal/Sub-Zero.bundle.git` into your PMS plugins folder
 - `cd Sub-Zero.bundle`
 - `git checkout develop-2.1`
 - done
