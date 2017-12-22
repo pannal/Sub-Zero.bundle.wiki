@@ -13,7 +13,7 @@ Once you have filled out this information (and saved it), Sub-Zero will query th
 If you use Filebot, you're all set! Filebot stores the original filename, along with some extra metadata, in each file's extended attributes. 
 
 #### Note about extended attribute fetching
-If Sub-Zero is running on Linux, it is advised to download the `attr` package to view extended attributes more efficiently. 
+If Sub-Zero is running on Linux, it is recommended to have the `attr` package to view extended attributes more efficiently. 
 
 # Sonarr/Radarr/Filebot
 
