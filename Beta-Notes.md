@@ -4,6 +4,9 @@
 - beta branch: develop-2.1
 - logs: https://github.com/pannal/Sub-Zero.bundle/wiki/Logs
 
+# New features
+[Sonarr/Radarr/Filebot](https://github.com/pannal/Sub-Zero.bundle/wiki/Refiners-for-renamed-files)
+
 # How do I get Beta 2.1?
 
 ## With Git
