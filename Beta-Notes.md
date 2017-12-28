@@ -5,7 +5,7 @@
 - logs: https://github.com/pannal/Sub-Zero.bundle/wiki/Logs
 
 # New features
-[Sonarr/Radarr/Filebot](https://github.com/pannal/Sub-Zero.bundle/wiki/Refiners-for-renamed-files)
+[Sonarr/Radarr/Filebot/file_info index files](https://github.com/pannal/Sub-Zero.bundle/wiki/Refiners-for-renamed-files)
 
 # How do I get Beta 2.1?
 
