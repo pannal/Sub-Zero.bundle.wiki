@@ -25,7 +25,7 @@ If you use Filebot and Plex accesses its media files over a network share (e.g. 
 
 If the option is checked, Sub-Zero will look for a file named `file_info` or `.file_info` containing information about the original filenames in the following format:
  - `file_info`/`.file_info` file sits next to media files
- - they should be UTF-8 encoded
+ - it's expected to be UTF-8 encoded
  - One `file_info` file per folder, only referencing "sister" media files in the same folder
  - One entry per line in `file_info` file
  - Each line consists of the following information: `new filename.ext="old.filename.ext"`
