@@ -9,6 +9,8 @@
 
 # How do I get Beta 2.1?
 
+## Join the SZ Slack [Here](https://szslack.fragstore.net)
+
 ## With Git
 - install [git](https://git-scm.com/) for your platform and make sure you can run `git --help` inside the command line of your choice
 - stop your PMS
