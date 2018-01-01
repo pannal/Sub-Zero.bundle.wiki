@@ -9,7 +9,7 @@
 
 # How do I get Beta 2.1?
 
-## Join the SZ Slack [Here](https://szslack.fragstore.net) and ask for a beta invite
+## Join the SZ Slack [Here](https://szslack.fragstore.net) (and ask for a beta invite if you haven't been invited yet)
 ## Without being invited into the beta and completing everything listed here, I won't be able to help you
 
 ## With Git
