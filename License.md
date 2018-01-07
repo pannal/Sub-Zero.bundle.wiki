@@ -86,6 +86,8 @@ Uses the following libraries and their LICENSE:
 - [LuminosoInsight/python-ftfy](https://github.com/LuminosoInsight/python-ftfy) (MIT)
 - [jquast/wcwidth](https://github.com/jquast/wcwidth) (MIT)
 
+For libraries used without explicit mentioning above, their respective licenses apply.
+
 [[Back to main page|Home]]
 
 [Go to top](#top)
