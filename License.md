@@ -86,6 +86,7 @@ Uses the following libraries and their LICENSE:
 - [LuminosoInsight/python-ftfy](https://github.com/LuminosoInsight/python-ftfy) (MIT)
 - [jquast/wcwidth](https://github.com/jquast/wcwidth) (MIT)
 - [mamins1376/Subscene-API](https://github.com/mamins1376/Subscene-API) (GPL)
+- [tsroten/fcache](https://github.com/tsroten/fcache) (MIT)
 
 For libraries used without explicit mentioning above, their respective licenses apply.
 
