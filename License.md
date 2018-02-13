@@ -85,6 +85,7 @@ Uses the following libraries and their LICENSE:
 - [carlsverre/wraptor](https://github.com/carlsverre/wraptor) (MIT)
 - [LuminosoInsight/python-ftfy](https://github.com/LuminosoInsight/python-ftfy) (MIT)
 - [jquast/wcwidth](https://github.com/jquast/wcwidth) (MIT)
+- [mamins1376/Subscene-API](https://github.com/mamins1376/Subscene-API) (GPL)
 
 For libraries used without explicit mentioning above, their respective licenses apply.
 
