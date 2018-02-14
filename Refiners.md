@@ -1,4 +1,4 @@
-With the release of Sub-Zero 2.1, several procedures have been implemented to retrieve more information about renamed files.
+With the release of Sub-Zero 2.5, several procedures have been implemented to retrieve more information about renamed files.
 
 # Sonarr/Radarr
 

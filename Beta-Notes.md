@@ -1,3 +1,5 @@
+#Beta 2.1 is closed and this page is out of date. 
+
 # Glossary
 - PMS: Plex Media Server
 - SZ: Sub-Zero
