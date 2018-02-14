@@ -7,6 +7,7 @@ Sub-Zero will search on the following sites for the best matching subtitles:
 * ~~TheSubDB~~
 * Podnapisi.NET
 * Addic7ed
+* SubScene
 * Legendas TV (mostly pt-BR)
 * TVsubtitles.net
 * NapiProjekt.pl (Polish)

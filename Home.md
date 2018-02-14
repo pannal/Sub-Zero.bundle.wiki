@@ -1,8 +1,8 @@
 # Welcome to the Sub-Zero wiki!
 
-## Wiki-version: 2.0
+## Wiki-version: 2.5
 ## Attention: 
-* If you don't include the source/format (HDTV, BluRay, etc.) in your TV media file names, lower the [minimum TV score](https://github.com/pannal/Sub-Zero.bundle/wiki/Sub%E2%80%90Zero-Configuration#scores-configuration) to 330, otherwise you get no subtitles!
+* If you don't include the source/format (HDTV, BluRay, etc.) in your TV media file names, set up your [[Refiners|Refiners-for-renamed-files]] or lower the [minimum TV score](https://github.com/pannal/Sub-Zero.bundle/wiki/Sub%E2%80%90Zero-Configuration#scores-configuration) to 330, otherwise you get no subtitles!
 * Quickbox Users and permission errors, [[Look here.|FAQ#Q3]]
 
 [![](https://img.shields.io/github/release/pannal/Sub-Zero.bundle.svg?style=flat)](https://github.com/pannal/Sub-Zero.bundle/releases) [![Maintenance](https://img.shields.io/maintenance/yes/2017.svg)]()
