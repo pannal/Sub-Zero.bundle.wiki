@@ -3,6 +3,7 @@
 * [[FAQ|FAQ]]
 * [[Installation|Installation]]
 * [[Configuration|Configuration]]
+* [[Using Filebot & Sonarr|Refiners]]
 * [[User Guide|User-Guide]]
 * [[Media Score|Media-score]]
 * [[Advanced usage|Advanced-usage]]
