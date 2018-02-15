@@ -1,6 +1,6 @@
 With the release of Sub-Zero 2.5, several procedures have been implemented to retrieve more information about renamed files.
 
-![Refiners](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/Conf/conf_renamers.png)
+![Refiners](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/Conf_v2.5/conf_renamers.png)
 # Sonarr/Radarr
 
 If you use Sonarr or Radarr, select `Sonarr/Radarr` in the `I rename my files using` dropdown. You will need to fill out: 
