@@ -32,4 +32,4 @@ Plex forum thread: [https://forums.plex.tv/discussion/186575](https://forums.ple
 * [[Support|Support]]
 * [[License|License]]
 
-Wiki credits go mainly to the awesome [@ukdtom](https://github.com/ukdtom) (Tommy Mikkelsen)
+Wiki credits go to [@ukdtom](https://github.com/ukdtom) (Tommy Mikkelsen) and [@mmgoodnow](https://github.com/mmgoodnow)
