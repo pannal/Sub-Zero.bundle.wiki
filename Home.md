@@ -13,6 +13,8 @@
 
 Originally based on [@bramwalet](https://github.com/bramwalet) awesome [Subliminal.bundle](https://github.com/bramwalet/Subliminal.bundle)
 
+The two main projects that make Sub-Zero possible are [subliminal](https://github.com/Diaoul/subliminal) and [guessit](https://github.com/guessit-io/guessit) - thank you!
+
 Plex forum thread: [https://forums.plex.tv/discussion/186575](https://forums.plex.tv/discussion/186575)
 
 
