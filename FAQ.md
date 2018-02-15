@@ -12,10 +12,9 @@ In your Plex library press the little cog and select "Refresh All Metadata" ([mo
 
 <a name="Q3"></a>
 ### Q3: Sub-Zero complains about permissions
-your library folders should be writable by the user your Plex server runs as
-  * to make your PMS user own your example library folder `/path/to/library`
-  * run ```chown -R `ps aux |grep -m1 com.plexapp.system |cut -f1 -d " " /path/to/library` ```
-  * while your PMS is running, on your own risk
+Your library folders should be writable by the user your Plex server runs.
+  * make sure your PMS system user owns your example library folder `/path/to/library` or
+  * make sure your PMS system user shares a common group with your downloaders that manage your library folders, and the libraries are chmod 775
 
 If running [QuickBox](https://quickbox.io/), then:
 * In a terminal, type: `apt-get install acl`
