@@ -11,7 +11,7 @@ Sub-Zero will search on the following sites for the best matching subtitles:
 * Legendas TV (mostly pt-BR)
 * TVsubtitles.net
 * NapiProjekt.pl (Polish)
-* Shooter.cn (Chinese)
+* ~~Shooter.cn (Chinese)~~
 * SubsCenter (Hebrew)
 * Titlovi.com (English, Bosnian, Croatian, Macedonian, Serbian (Cyrlic), Serbian (Latin), Slovenian)
 
