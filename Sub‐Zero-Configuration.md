@@ -71,6 +71,7 @@ To configure those, look [[here|Provider]].
 <a name="PostManipulate"></a>
 <a name="Mods"></a>
 ## Mods
+These are what's called the "default mods" throughout the channel and wiki.
 ![Mods](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/Conf_v2.5/conf_mods.png)
 
 1. Remove Hearing Impaired tags from downloaded subtitles
