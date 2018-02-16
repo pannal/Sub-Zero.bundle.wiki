@@ -17,7 +17,7 @@ The configuration page will now show. Let's go through that for a short couple o
 3. Only download foreign/forced subtitles (whose language is different from the source audio)
 4. Display languages with country attribute as [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes); this means that a pt-BR subtitle will display as Portuguese in clients)
 5. Treat languages with country attribute as ISO 639-1; this means that if a pt subtitle exists, pt-BR will not be downloaded
-6. Restrict to one language (Only use if you only download for one language, and will avoid MyMedia.**LangCode**.srt). Subtitles will show up as "Unknown" language in Plex.
+6. Restrict to one language (Only use if you only download for one language, and will avoid MyMedia.**LangCode**.srt). Subtitles will show up as the first language in Plex.
 7. When detecting embedded subtitles in a media, and it's without a language code (UND/Unknown), it will be treated as selected language number 1
 
 <a name="Refiners"></a>
