@@ -68,7 +68,7 @@ To configure those, look [[here|Provider]].
    * "force non-HI": skip subtitles if the hearing impaired flag is set
 2. Remove Hearing Impaired tags from downloaded subtitles
 
-<a name="PostManipulate">
+<a name="PostManipulate"></a>
 <a name="Mods"></a>
 ## Mods
 ![Mods](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/Conf_v2.5/conf_mods.png)
