@@ -5,7 +5,7 @@
 * If you rename your media files and don't include the source/format in their filenames (HDTV, BluRay, etc.), set up your [[Refiners|Refiners]]. 
 * Quickbox Users and permission errors, [[Look here.|FAQ#Q3]]
 
-[![](https://img.shields.io/github/release/pannal/Sub-Zero.bundle.svg?style=flat)](https://github.com/pannal/Sub-Zero.bundle/releases) [![Maintenance](https://img.shields.io/maintenance/yes/2017.svg)]()
+[![](https://img.shields.io/github/release/pannal/Sub-Zero.bundle.svg?style=flat)](https://github.com/pannal/Sub-Zero.bundle/releases) [![Maintenance](https://img.shields.io/maintenance/yes/2018.svg)]()
 
 ![Logo](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/subzero.gif)
 
