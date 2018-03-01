@@ -6,6 +6,7 @@
 * [[Using Filebot & Sonarr|Refiners]]
 * [[User Guide|User-Guide]]
 * [[Media Score|Media-score]]
+* [[Refiners (Sonarr/Radarr/...)]|Refiners]]
 * [[Advanced usage|Advanced-usage]]
 * [[Developers Corner|Developers-Corner]]
 * [[Support|Support]]
