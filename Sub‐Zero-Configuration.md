@@ -145,6 +145,7 @@ These are what's called the "default mods" throughout the channel and wiki.
 
 1. Call this executable upon successful subtitle download
    * Here you can specify a file to be executed after SZ finish downloading a subtitle
+   * An example script for pushover [can be found here](https://forums.plex.tv/discussion/comment/1635201/#Comment_1635201)
    * Available parameters: 
       - `%(subtitle_language)s`
       - `%(subtitle_path)s`
