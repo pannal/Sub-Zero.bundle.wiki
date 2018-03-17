@@ -3,13 +3,13 @@
 # Glossary
 - PMS: Plex Media Server
 - SZ: Sub-Zero
-- beta branch: develop-2.1
+- beta branch: develop-2.5
 - logs: https://github.com/pannal/Sub-Zero.bundle/wiki/Logs
 
 # New features
 [Sonarr/Radarr/Filebot/file_info index files](https://github.com/pannal/Sub-Zero.bundle/wiki/Refiners-for-renamed-files)
 
-# How do I get Beta 2.1?
+# How do I get into the Beta?
 
 ## Join the SZ Slack [Here](https://szslack.fragstore.net) (and ask for a beta invite if you haven't been invited yet)
 ## Without being invited into the beta and completing everything listed here, I won't be able to help you
