@@ -1,5 +1,5 @@
 # Beta 2.5 has concluded.
-## You can still join the "rolling" develop-branch-testing by following this
+## You can still join the "rolling" develop-branch-testing by following this document.
 
 # Glossary
 - PMS: Plex Media Server
