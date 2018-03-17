@@ -1,4 +1,4 @@
-# Beta 2.1 is closed and this page is out of date. 
+# Beta 2.5 has concluded.
 # You can still join the "rolling" develop-branch-testing by following this
 
 # Glossary
