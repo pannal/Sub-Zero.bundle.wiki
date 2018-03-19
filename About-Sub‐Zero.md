@@ -1,3 +1,6 @@
+# ![Logo](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/subzero-31x48.gif) About Sub-Zero 
+
+
 Sub-Zero is a Metadata agent, that will download subtitles automatically for your movies and TV-Shows, but where it differs from other agents out there, is that it not only can search multiple sites for the best match, but also has a build in scheduler and a graphical interface for manual operations.  
 
 Sub-Zero is based on [Subliminal](https://github.com/bramwalet/Subliminal.bundle). 
