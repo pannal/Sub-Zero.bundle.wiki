@@ -21,7 +21,7 @@
 - delete `Sub-Zero.bundle` inside your [plugins folder](https://support.plex.tv/hc/en-us/articles/202915258-Where-is-the-Plex-Media-Server-data-directory-located-)
 - `git clone https://github.com/pannal/Sub-Zero.bundle.git` into your PMS plugins folder
 - `cd Sub-Zero.bundle`
-- `git checkout develop-2.1`
+- `git checkout develop-2.5`
 - done
 
 Once you've done that, you can simply use `git pull` to receive updates from the beta branch, then restart your PMS or go to the SZ advanced menu and restart the plugin.
