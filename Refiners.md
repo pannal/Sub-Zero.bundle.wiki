@@ -32,7 +32,7 @@ If the option is checked, Sub-Zero will look for a file named `file_info` or `.f
  - it's expected to be UTF-8 encoded
  - One `file_info` file per folder, only referencing "sister" media files in the same folder
  - One entry per line in `file_info` file
- - Each line consists of the following information: `new filename.ext="old.filename.ext"`
+ - Each line consists of the following information: `current filename.ext="old.filename.ext"` (or `current filename.ext="filename.with.more.info.ext"`)
 
 ### Example
 #### Directory Structure
