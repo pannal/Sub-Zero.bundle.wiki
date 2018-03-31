@@ -24,6 +24,9 @@ If you use a combination of Filebot and Sonarr/Radarr select `Sonarr/Radarr/File
 
 If you use Filebot and Plex accesses its media files over a network share (e.g. smb), extended attribute fetching may not work. In that case, or if you have another renaming workflow, you can still use Sub-Zero. Select `none of the above` in the `I rename my files using` dropdown, and check the `Retrieve original filename from .file_info/file_info index files` box.
 
+This is also helpful for people who create their own media files and thus, don't have an "original" filename available.
+Adding info about the source of the media file (e.g. DVDRip, BluRay, HDTV) helps finding subtitles.
+
 If the option is checked, Sub-Zero will look for a file named `file_info` or `.file_info` containing information about the original filenames in the following format:
  - `file_info`/`.file_info` file sits next to media files
  - it's expected to be UTF-8 encoded
