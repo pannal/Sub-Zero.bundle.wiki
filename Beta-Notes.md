@@ -1,4 +1,4 @@
-# Beta 2.5 has concluded.
+# Beta 2.5 has concluded. This is the rolling develop version of 2.5.
 ## You can still join the "rolling" develop-branch-testing by following this document.
 
 # Glossary
@@ -8,7 +8,8 @@
 - logs: https://github.com/pannal/Sub-Zero.bundle/wiki/Logs
 
 # New features
-[Sonarr/Radarr/Filebot/file_info index files](https://github.com/pannal/Sub-Zero.bundle/wiki/Refiners-for-renamed-files)
+- Shipped UnRAR support in the works
+- i18n
 
 # How do I get into the Beta?
 
