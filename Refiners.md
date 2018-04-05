@@ -43,5 +43,5 @@ If the option is checked, Sub-Zero will look for a file named `file_info` or `.f
 ——— Show - S01E02 - Goodbye World.mkv  
 
 #### `.file_info` Contents
-Show - S01E01 - Hello World.mkv="show.S01E01.720p.HDTV.x264-KILLERS"  
-Show - S01E02 - Goodbye World.mkv="show.s01e02.1080p.WEB-DL.H.264-VISUM"  
+Show - S01E01 - Hello World.mkv="show.S01E01.720p.HDTV.x264-KILLERS.mkv"  
+Show - S01E02 - Goodbye World.mkv="show.s01e02.1080p.WEB-DL.H.264-VISUM.mkv"  
