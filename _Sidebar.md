@@ -12,3 +12,4 @@
 * [[Support|Support]]
 * [[License|License]]
 * [[Donate|Donate]]
+* [[For Translators|For-Translators]]
