@@ -61,4 +61,9 @@ Please [follow this to fix the issue](https://forums.plex.tv/discussion/209304/s
 ### Q10: Addic7ed only returns subtitles for a single language
 Be sure to set your [Addic7ed account's language settings](http://www.addic7ed.com/panel_edit_profile.php) to `all`.
 
+<a name="Q10"></a>
+### Q10: The Background task for recently added missing subtitles doesn't work/find anything
+Before that task does anything, SZ needs to "know" about your items by creating an empty subtitle storage information for them. In order for this to happen, [please refresh your library metadata once](#Q2).
+
+
 [[Back to main page|Home]]
