@@ -1,5 +1,7 @@
 # Welcome to the Sub-Zero wiki!
 
+## Be sure to read [[the FAQ|FAQ]]!
+
 ## Wiki-version: 2.5
 ## Attention: 
 * If you rename your media files and don't include the source/format in their filenames (HDTV, BluRay, etc.), set up your [[Refiners|Refiners]]. 
