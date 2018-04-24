@@ -12,7 +12,7 @@ In your library sidebar press the three dots and select "Refresh All Metadata" (
 
 <a name="Q3"></a>
 ### Q3: Sub-Zero complains about permissions
-Your library folders should be writable by the user your Plex server runs.
+Your library folders should be writable by the user your Plex server runs as.
   * make sure your PMS system user owns your example library folder `/path/to/library` or
   * make sure your PMS system user shares a common group with your downloaders that manage your library folders, and the libraries are chmod 775
 
