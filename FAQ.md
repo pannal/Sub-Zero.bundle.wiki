@@ -65,5 +65,9 @@ Be sure to set your [Addic7ed account's language settings](http://www.addic7ed.c
 ### Q10: The Background task for recently added missing subtitles doesn't work/find anything
 Before that task does anything, SZ needs to "know" about your items by creating an empty subtitle storage information for them. In order for this to happen, [please refresh your library metadata once](#Q2).
 
+<a name="Q11"></a>
+### Q11: I've changed the primary metadata agent for my library and now my old movies don't get any subtitles
+Changing the primary metadata provider for your library doesn't change the provider used when an item was added to the library. Either enable SZ for the old primary metadata agent as well, or break down the library and re-create it.
+
 
 [[Back to main page|Home]]
