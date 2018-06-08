@@ -6,7 +6,7 @@ If so, go to `Settings/Agents` of your server, and select the `Movies/Plex Movie
 <a name="Q2"></a>
 ### Q2: I'm running the plugin for the first time and want to have subtitles for all of my old items
 
-In your library sidebar press the three dots and select "Refresh All Metadata" ([more info](https://support.plex.tv/articles/200289306-scanning-vs-refreshing-a-library/)). This will re-download the library's metadata (e.g. posters, descriptions, subtitles, and other info) from the internet. Note that large libraries might run into API usage limits imposed by the various subtitle provider websites, you will just need to be patient until the scheduler runs another full search. 
+In your library sidebar press the three dots and select "Refresh All Metadata" ([more info](https://support.plex.tv/articles/200289306-scanning-vs-refreshing-a-library/)). This will re-download the library's metadata (e.g. posters, descriptions, subtitles, and other info) from the internet. Note that large libraries might run into API usage limits imposed by the various subtitle provider websites, you will just need to be patient and run the refresh multiple times over a couple of days. 
 
 ![Finding Refresh All Button](https://support.plex.tv/wp-content/uploads/sites/4/2013/09/mceclip2-19.png)
 
