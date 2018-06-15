@@ -33,7 +33,7 @@ Locate your [Plex Meta-Data Agents](https://support.plex.tv/hc/en-us/articles/20
 <a name="Q6"></a>
 ### Q6: Sub-Zero doesn't find any or wrong subtitles for my media
 
-Although SZ tries to be smart, folder/file-naming may be your issue. See [[How Matching Works|How-Matching-Works]] for more info.
+Although SZ tries to be smart, folder/file-naming may be your issue. See [[How Matching Works|How-Matching-Works]] for more info. If you use software to rename your media files, be sure to read up on [[Refiners|Refiners]].
 
 Also you may want to [[adjust the scoring system|Media-Score]].
 
