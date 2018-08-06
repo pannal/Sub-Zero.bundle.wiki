@@ -8,9 +8,7 @@ So here's howto:
   * Note: Above is for a manual installation, but if already using it via Git, then simply checkout the `i18n` branch
   * Note2: This branch is in developer mode, and as such, will **NOT** automatically update!
   * Note3: All your existing settings of Sub-Zero will be retained, so not to worry here
-* Open up the file named `<Sub-Zero plugin dir>/Contents/Code/__init__.py` file
-  * Remove the # sign in front of line 49
-  * Change `de` to the relevant language code
+* Change the language of your Plex client (most likely Plex Web) to the language you want to translate to
 * Export your language into a json file from POEditor
   * Select your language, as you normally do when translation
   * Select top icon from the toolbar on the right, named "Export"
