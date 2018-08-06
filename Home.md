@@ -1,6 +1,7 @@
 # Welcome to the Sub-Zero wiki!
 
 ## Be sure to read [[the FAQ|FAQ]]!
+## Being asked for logs? [[Check here|Logs]]!
 
 ## Wiki-version: 2.5
 ## Attention: 
@@ -18,12 +19,6 @@ Originally based on [@bramwalet](https://github.com/bramwalet) awesome [Sublimin
 The two main projects that make Sub-Zero possible are [subliminal](https://github.com/Diaoul/subliminal) and [guessit](https://github.com/guessit-io/guessit) - thank you!
 
 Plex forum thread: [https://forums.plex.tv/discussion/186575](https://forums.plex.tv/discussion/186575)
-
-
-***
-> **Being asked for logs? [[Check here|Logs]]!**
-
-***
 
 #### Wiki index
 * [[About Sub-Zero|About-Sub‐Zero]]
