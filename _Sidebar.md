@@ -8,6 +8,7 @@
 * [[Media Score|Media-score]]
 * [[Refiners (Sonarr/Radarr/...)]|Refiners]]
 * [[Advanced usage|Advanced-usage]]
+* [[Advanced settings|Advanced settings]]
 * [[Developers Corner|Developers-Corner]]
 * [[Support|Support]]
 * [[License|License]]
