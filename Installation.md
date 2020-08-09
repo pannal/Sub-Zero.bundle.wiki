@@ -5,7 +5,7 @@
 #### Otherwise
 * Grab the [latest release](https://github.com/pannal/Sub-Zero.bundle/releases/latest)
 * unpack it
-* place the `Sub-Zero.bundle` folder inside `Library/Application Support/Plex Media Server/Plug-ins/`
+* place the `Sub-Zero.bundle` folder inside `~/Library/Application Support/Plex Media Server/Plug-ins/`
 * restart your Plex Media Server.
 
 Afterwards it should be automatically updated.
