@@ -12,7 +12,7 @@ Afterwards it should be automatically updated.
 
 Additionally, you need to enable the plugin for the library:
 - go to Settings -> Server -> Agents -> Movies/TV Shows.
-- select the metadata provider you use on your library, e.g.: Freebase (movies) or TheTVDB (series) - any of the newer agents will _not_ work (use TheTVDB and Plex Movie (legacy)!)
+- select the metadata provider you use on your library, e.g.: Freebase (movies) or TheTVDB (series) - Please Note: Any of the newer agents will _not_ work (instead use the older agents "TheTVDB" and "Plex Movie (legacy)"!)
 - enable Sub-Zero Subtitles (TV/Movies)
 - configure them.
 - refresh your library (or individual movies/TV shows)
